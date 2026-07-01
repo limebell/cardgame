@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "에르핀",
+    "type": "Minion",
+    "rarity": "Common",
+    "effectType": "None",
+    "cost": 1,
+    "attack": 1,
+    "health": 3,
+    "effectValue": 0,
+    "addressableKey": "erpin"
+  },
+  {
+    "id": 2,
+    "name": "네르",
+    "type": "Minion",
+    "rarity": "Common",
+    "effectType": "None",
+    "cost": 2,
+    "attack": 3,
+    "health": 2,
+    "effectValue": 0,
+    "addressableKey": "ner"
+  },
+  {
+    "id": 3,
+    "name": "에슈르",
+    "type": "Minion",
+    "rarity": "Common",
+    "effectType": "None",
+    "cost": 3,
+    "attack": 5,
+    "health": 3,
+    "effectValue": 0,
+    "addressableKey": "ashur"
+  },
+  {
+    "id": 4,
+    "name": "빵테오",
+    "type": "spell",
+    "rarity": "Common",
+    "effectType": "DamageTarget",
+    "cost": 2,
+    "attack": 0,
+    "health": 0,
+    "effectValue": 5,
+    "addressableKey": "bbangteor"
+  },
+  {
+    "id": 5,
+    "name": "딸기맛 캡슐",
+    "type": "spell",
+    "rarity": "Common",
+    "effectType": "Heal",
+    "cost": 4,
+    "attack": 0,
+    "health": 0,
+    "effectValue": 5,
+    "addressableKey": "strawberry_capsule"
+  }
+]
