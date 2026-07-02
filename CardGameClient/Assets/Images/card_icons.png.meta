@@ -212,8 +212,8 @@ TextureImporter:
         serializedVersion: 2
         x: 600
         y: 617
-        width: 334
-        height: 398
+        width: 331
+        height: 344
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -276,10 +276,10 @@ TextureImporter:
       name: card_icons_8
       rect:
         serializedVersion: 2
-        x: 923
-        y: 320
-        width: 490
-        height: 703
+        x: 986
+        y: 616
+        width: 329
+        height: 345
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}

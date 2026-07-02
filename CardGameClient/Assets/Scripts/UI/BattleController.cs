@@ -28,6 +28,7 @@ public sealed class BattleController : MonoBehaviour
     [SerializeField] private TMP_Text _opponentHpText;
     [SerializeField] private TMP_Text _turnStatusText;
     [SerializeField] private TMP_Text _playerManaText;
+    [SerializeField] private TMP_Text _opponentManaText;
     [SerializeField] private TMP_Text _statusMessageText;
 
     [Header("Board")]
@@ -112,9 +113,10 @@ public sealed class BattleController : MonoBehaviour
         ClearBoardViews();
 
         _opponentNameText.text = state.Opponent.UserName;
-        _playerHpText.text = $"HP {state.You.Hp}";
-        _opponentHpText.text = $"HP {state.Opponent.Hp}";
-        _playerManaText.text = $"Mana {state.You.Mana}/{state.You.MaxMana}";
+        _playerHpText.text = $"{state.You.Hp}";
+        _opponentHpText.text = $"{state.Opponent.Hp}";
+        _playerManaText.text = $"{state.You.Mana}/{state.You.MaxMana}";
+        _opponentManaText.text = $"{state.Opponent.Mana}/{state.Opponent.MaxMana}";
         _turnStatusText.text = BuildTurnStatusText(state);
 
         var isMyTurn = state.Status == BattleStatus.InProgress && state.IsMyTurn;
