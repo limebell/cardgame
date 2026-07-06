@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardGame.Contracts", "CardGame.Contracts\CardGame.Contracts.csproj", "{C72C42A6-1763-03AE-0AC2-52AD13F3D671}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CardGameServer", "CardGameServer\CardGameServer.csproj", "{974E9857-6F6D-8BBB-76B6-2F05B04E7C71}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C72C42A6-1763-03AE-0AC2-52AD13F3D671}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C72C42A6-1763-03AE-0AC2-52AD13F3D671}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C72C42A6-1763-03AE-0AC2-52AD13F3D671}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C72C42A6-1763-03AE-0AC2-52AD13F3D671}.Release|Any CPU.Build.0 = Release|Any CPU
+		{974E9857-6F6D-8BBB-76B6-2F05B04E7C71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{974E9857-6F6D-8BBB-76B6-2F05B04E7C71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{974E9857-6F6D-8BBB-76B6-2F05B04E7C71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{974E9857-6F6D-8BBB-76B6-2F05B04E7C71}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {06B463AB-B799-434E-B91F-C21C29C759DD}
+	EndGlobalSection
+EndGlobal
