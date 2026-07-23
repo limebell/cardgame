@@ -7,3 +7,5 @@ Temp/
 Logs/
 Build/
 Builds/
+
+*.pem
