@@ -10,7 +10,7 @@ REST API로 인증·유저·카드 데이터를 제공하고, SignalR로 실시�
 - MySQL 8.x (로컬 또는 원격 인스턴스)
 - (선택) Unity 클라이언트와 연동 시 [CardGameClient](../CardGameClient) 저장소
 
-## 시작하기
+## 로컬에서 시작하기
 
 ### 1. MySQL Container 생성
 
@@ -82,7 +82,58 @@ MySQL DB를 확인해 다음의 테이블들이 있는 것을 확인할 수 있�
 dotnet run --project CardGameServer
 ```
 
+## 도커로 시작하기
+
+서버 이미지만 Docker로 빌드·실행하는 방법입니다.  
+MySQL은 [로컬에서 시작하기](#로컬에서-시작하기)의 MySQL Container 생성 절차 등으로 미리 준비되어 있어야 합니다.  
+서버는 시작 시 `MigrateAsync`로 DB 마이그레이션을 적용하므로, 별도 `dotnet ef database update`는 필요하지 않습니다.
+
+### 사전 요구 사항
+
+- [Docker](https://docs.docker.com/get-docker/)
+- 접근 가능한 MySQL 인스턴스
+
+### 1. 이미지 빌드
+
+저장소 루트(`CardGameServer/`)에서 아래 명령을 실행합니다.
+
+```bash
+docker build -t cardgame-server .
+```
+
+### 2. 컨테이너 실행
+
+연결 문자열은 환경 변수 `ConnectionStrings__DefaultConnection`으로 주입합니다.  
+아래 예시는 호스트에서 실행 중인 MySQL(`localhost:3306`)에 연결합니다.
+
+```bash
+docker run --rm -d \
+  --name cardgame-server \
+  -p 8080:8080 \
+  -e ConnectionStrings__DefaultConnection="Server=host.docker.internal;Port=3306;Database=cardgame_db;User=root;Password=rootpass;" \
+  cardgame-server
+```
+
+macOS / Windows Docker Desktop에서는 `host.docker.internal`로 호스트의 MySQL에 접근할 수 있습니다.  
+Linux에서는 `--add-host=host.docker.internal:host-gateway`를 추가하세요.
+
+서버는 `http://localhost:8080`에서 수신합니다. Unity 클라이언트와 연동할 때 base URL을 이 주소에 맞춥니다.
+
+### 3. 동작 확인
+
+```bash
+curl http://localhost:8080/api/version
+docker logs -f cardgame-server
+```
+
+### 4. 종료
+
+```bash
+docker stop cardgame-server
+```
+
 ## API 개요
+
 
 모든 REST 요청(버전 확인 API 제외)에는 `Client-Version` 헤더가 필요합니다.  
 `appsettings.json`의 `ClientVersion:RequiredVersion`과 일치하지 않으면 `426 Upgrade Required`가 반환됩니다.
