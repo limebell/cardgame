@@ -23,5 +23,16 @@
   <ItemGroup>
     <ProjectReference Include="..\CardGame.Contracts\CardGame.Contracts.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <Content Update="GameData/cards.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+
+    <None Update="GameData/cards.version">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </None>
+  </ItemGroup>
 
 </Project>
