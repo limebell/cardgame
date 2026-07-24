@@ -124,4 +124,3 @@ app.MapControllers();
 app.MapHub<GameHub>("/hub/game");
 
 app.Run();
-1
