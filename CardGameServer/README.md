@@ -84,8 +84,6 @@ dotnet run --project CardGameServer
 
 ## 도커로 시작하기
 
-서버 이미지만 Docker로 빌드·실행하는 방법입니다.  
-MySQL은 [로컬에서 시작하기](#로컬에서-시작하기)의 MySQL Container 생성 절차 등으로 미리 준비되어 있어야 합니다.  
 서버는 시작 시 `MigrateAsync`로 DB 마이그레이션을 적용하므로, 별도 `dotnet ef database update`는 필요하지 않습니다.
 
 ### 사전 요구 사항
